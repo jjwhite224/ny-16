@@ -9,12 +9,47 @@ body {
   padding: 0 20px;
 }
 
+iframe {
+  display: block;
+  width: 600px;
+  border: none;
+  
+}
+#datawrapper-chart-5nYTm{
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+}
+#datawrapper-chart-nu9Eh {
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+#maps {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+#maps iframe {
+  flex: 1 1 0;
+  width: 0;
+  min-width: 0;
+}
+
 #container {
   margin: 0 auto;
 }
 
 #article {
   display: flex;
+  align-items: flex-start;
+}
+
+#story-text {
+  flex: 1;
+  min-width: 0;
 }
 
 #title-box {
@@ -45,9 +80,16 @@ p {
 
 
 #sidebar {
+  width: 220px;
+  flex-shrink: 0;
   margin-left: 20px;
   background-color: #CCC7BD;
   padding: 10px;
+  overflow-wrap: anywhere;
+}
+
+#sidebar h2:first-child {
+  margin-top: 0;
 }
 
 h2 {
@@ -114,6 +156,15 @@ a {
     width: 100%;
     margin-left: 0;
     margin-top: 20px;
+  }
+
+  #maps {
+    flex-direction: column;
+  }
+
+  #maps iframe {
+    flex: none;
+    width: 100%;
   }
 
   /* Finally, we adjust the font sizes for smaller screens */
