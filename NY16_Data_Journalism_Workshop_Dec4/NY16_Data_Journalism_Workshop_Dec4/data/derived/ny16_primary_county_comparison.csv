@@ -1,0 +1,5 @@
+year,primary_date,district,county,bowman_votes,main_opponent,main_opponent_votes,bowman_margin_vs_main_opponent,county_all_ballots_reported,district_all_ballots_reported,county_share_of_district_ballots_pct,bowman_share_of_two_candidate_vote_pct,source_file,source_url
+2020,2020-06-23,NY-16,Bronx,22021,Eliot L. Engel,13258,8763,37405,94132,39.7368,62.4196,877_table.csv,https://results.elections.ny.gov/contest/877
+2020,2020-06-23,NY-16,Westchester,27346,Eliot L. Engel,22891,4455,56727,94132,60.2632,54.4340,877_table.csv,https://results.elections.ny.gov/contest/877
+2024,2024-06-25,NY-16,Bronx,6839,George S. Latimer,1355,5484,8288,78805,10.5171,83.4635,5580_table.csv,https://results.elections.ny.gov/contest/5580
+2024,2024-06-25,NY-16,Westchester,25601,George S. Latimer,44554,-18953,70517,78805,89.4829,36.4921,5580_table.csv,https://results.elections.ny.gov/contest/5580

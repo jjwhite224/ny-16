@@ -1,0 +1,1 @@
+Supplemental research only. The long `00201900016...Recap.csv` is from the November 5, 2024 general election — NOT the June Bowman-vs.-Latimer primary. The `George_Latimer_votes.csv` file contains later congressional roll-call selections. Neither was used to construct the main chart or primary comparison CSV.

@@ -1,0 +1,4 @@
+year,snapshot_date,district,bronx_active_democrats,westchester_active_democrats,district_active_democrats,bronx_share_pct,westchester_share_pct,source_file,source_url
+2020,2020-11-01,NY-16,113932,165677,279609,40.7469,59.2531,congress_nov20(1).xlsx,https://elections.ny.gov/enrollment-congressional-district-november-1-2020
+2024,2024-11-01,NY-16,35126,230116,265242,13.2430,86.7570,congress_nov24(1).xlsx,https://elections.ny.gov/enrollment-congressional-district-november-1-2024
+2026,2026-11-01,NY-16,35064,229571,264635,13.2499,86.7501,congress_nov26.xlsx,https://elections.ny.gov/enrollment-congressional-district-november-1-2026
