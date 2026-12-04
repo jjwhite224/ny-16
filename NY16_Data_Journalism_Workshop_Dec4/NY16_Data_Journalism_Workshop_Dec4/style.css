@@ -1,1 +1,129 @@
 
+/* These are our default styles. They give the page its structure, but they're not responsive. Try opening it on your phone to see   */
+
+* { box-sizing: border-box; }
+
+body {
+  background-color: #F5F4F2;
+  color: #0E0D0B;
+  padding: 0 20px;
+}
+
+#container {
+  margin: 0 auto;
+}
+
+#article {
+  display: flex;
+}
+
+#title-box {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-family:Arial, Helvetica, sans-serif;
+  font-size: 36px;
+}
+
+#subhed {
+  font-family: Arial, Helvetica, sans-serif;
+  font-style: italic;
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+
+
+p {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 18px;
+  margin-bottom: 10px;
+  line-height: 26px;
+}
+
+
+
+#sidebar {
+  margin-left: 20px;
+  background-color: #CCC7BD;
+  padding: 10px;
+}
+
+h2 {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+
+ul {
+  padding-inline-start: 0;
+  list-style-type: none;
+}
+li {
+  margin-bottom: 10px;
+}
+
+a {
+  color: #0E0D0B;
+  text-decoration: underline;
+}
+
+
+/* Everything below this are responsive styles. They will make the page adapt to different screen sizes. */
+
+/* Step 1: Make the page container and sections fluid. Note how we replace the fixed widths with a percentage and instead use pixels to specify a maximum width. That's because we want the page to take up the full width of the screen. */
+
+#container {
+  width: 100%;
+  max-width: 960px;
+}
+
+#article {
+  width: 100%;
+  max-width: 960px;
+}
+
+#title-box {
+  width: 100%;
+  max-width: 960px;
+}
+
+/* Step 2: Make the image size fluid. It's the same idea as the container: Instead of setting a fixed size, we want it to take up the full width of the screen, But then get no larger than the max width. */
+
+#lead-image {
+  width: 100%;
+  max-width: 960px;
+}
+
+/* This is a media query. It tells the browser to only apply styles inside of it if the screen is smaller than 750px wide. You can use this to set specific styles for phones and other small devices. */
+@media (max-width: 750px){
+
+  /* These three styles will make the article and sidebar stack atop each other instead of sitting side by side. The article will be on top, with the sidebar below. Both will also take up the full width of the screen. */
+
+  #article {
+    flex-direction: column;
+  }
+
+  #story-text {
+    width: 100%;
+  }
+
+  #sidebar {
+    width: 100%;
+    margin-left: 0;
+    margin-top: 20px;
+  }
+
+  /* Finally, we adjust the font sizes for smaller screens */
+
+  h1 {
+    font-size: 28px;
+  }
+
+  #subhed {
+    font-size: 20px;
+  }
+
+}
