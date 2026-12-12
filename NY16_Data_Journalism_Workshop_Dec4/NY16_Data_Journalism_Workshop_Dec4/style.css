@@ -82,7 +82,7 @@ iframe {
   max-width: 760px;
   min-width: 0 !important;
   margin: 28px auto;
-  background-color: white;
+ background-color: #EFE4D2;
 }
 
 #maps {
@@ -94,7 +94,7 @@ iframe {
 #maps iframe {
   flex: 1 1 0;
   min-width: 0;
-  background-color: white;
+  background-color: #EFE4D2;
 }
 
 h2 {
