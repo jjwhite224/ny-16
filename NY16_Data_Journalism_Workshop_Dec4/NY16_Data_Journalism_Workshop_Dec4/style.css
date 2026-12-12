@@ -61,6 +61,7 @@ h1 {
 }
 
 #story-text p {
+  color:#302923; 
   max-width: 680px;
   margin: 20px auto;
   text-align: left;
