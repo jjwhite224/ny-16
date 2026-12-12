@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Who speaks for Co-op City?</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div id="container">
+      <section id="title-box">
+        <h1>Who speaks for Co-op City?</h1>
+        <p id="subhed">Two rounds of redistricting changed who represents Co-op City and reshaped the Bronx's influence in NY-16.</p>
+        <p id="author">By Jelani White</p>
+        <p>December 11, 2026</p>
+      </section>
+
+      <section id="article">
+        <section id="story-text">
+          <p>Since 2021, Co-op City has had three congressional representatives without residents moving.</p>
+
+          <p>For the 2022 election, court-ordered redistricting moved Co-op City from Jamaal Bowman's NY-16 into Alexandria Ocasio-Cortez's NY-14.</p>
+
+          <!-- Visualization 1: Congressional boundaries -->
+          <div id="maps">
+            <iframe title="NY-16 in 2020" aria-label="Locator map" id="datawrapper-chart-teVrX" src="https://datawrapper.dwcdn.net/teVrX/3/" scrolling="no" frameborder="0" style="width: 0; border: none;" height="547" data-external="1"></iframe>
+            <iframe title="NY-16 in 2022" aria-label="Locator map" id="datawrapper-chart-imR5O" src="https://datawrapper.dwcdn.net/imR5O/2/" scrolling="no" frameborder="0" style="width: 0; border: none;" height="547" data-external="1"></iframe>
+            <iframe title="NY-16 in 2024" aria-label="Locator map" id="datawrapper-chart-n0xoX" src="https://datawrapper.dwcdn.net/n0xoX/3/" scrolling="no" frameborder="0" style="width: 0; border: none;" height="547" data-external="1"></iframe>
+          </div>
+
+          <p>Jonathan Cervas, who drew the 2022 map, <a href="https://jonathancervas.com/2022/NY/CERVAS-SM-NY-2022.pdf#page=20">cited population constraints and minority representation</a> despite hundreds of requests to keep Co-op City in NY-16. Redistricting expert Jeffrey Wice attributed the instability to the breakdown of the state's redistricting commission.</p>
+
+          <p>In 2024, legislators rejected the commission's proposal, returning Co-op City to what Senator Michael Gianaris called its <a href="https://www.nysenate.gov/transcripts/2024-02-28t1358">“traditional congressional district.”</a> According to <a href="https://gothamist.com/news/new-ny-congressional-districts-would-give-dems-a-boost">Gothamist</a>, Bowman's allies sought Co-op City's return, while Latimer's allies sought to keep NY-16 predominantly in Westchester. The redraw removed part of Wakefield.</p>
+
+          <p>“It did not seem to do anything for the residents of Co-Op City except maybe confuse people about which district they live in,” Cervas said.</p>
+
+          <p>The Bronx's share of NY-16's active registered Democrats fell from 40.7% in 2020 to 13.2% in 2024. Its share of primary ballots declined from 39.7% to 10.5%.</p>
+
+          <!-- Visualization 2: Democratic enrollment -->
+          <iframe title="The Bronx's shrinking share of NY-16's electorate" aria-label="Stacked bars" id="datawrapper-chart-5nYTm" src="https://datawrapper.dwcdn.net/5nYTm/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="191" data-external="1"></iframe>
+
+          <p>Despite receiving 83.5% of the Bronx vote between the two leading candidates, Bowman lost to Westchester County Executive George Latimer. Outside spending favored Latimer $17.7 million to $3 million, <a href="https://abcnews.com/538/15-elections-watch-new-york-colorado-utah-south/story?id=111358930">ABC News reported</a>.</p>
+
+          <!-- Visualization 3: Primary election results -->
+          <iframe title="Bowman's Democratic primary vote share in the Bronx and NY-16" aria-label="Line chart" id="datawrapper-chart-nu9Eh" src="https://datawrapper.dwcdn.net/nu9Eh/3/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="485" data-external="1"></iframe>
+
+          <p>In 2026, Latimer faced no Democratic primary challenger, while the Bronx's share of active Democratic enrollment remained roughly 13%.</p>
+
+          <p>For Co-op City, returning to its former district did not mean returning to its former electorate. How much influence does the community retain over who represents it?</p>
+        </section>
+      </section>
+
+      <h2>Data sources and reporting</h2>
+      <ul>
+        <li><a href="https://results.elections.ny.gov/contest/877">2020 primary results</a></li>
+        <li><a href="https://results.elections.ny.gov/contest/5580">2024 primary results</a></li>
+        <li><a href="https://elections.ny.gov/enrollment-congressional-district-november-1-2020">2020 voter enrollment</a></li>
+        <li><a href="https://elections.ny.gov/enrollment-congressional-district-november-1-2024">2024 voter enrollment</a></li>
+        <li><a href="data/derived/ny16_enrollment_summary.csv">Enrollment data (CSV)</a></li>
+        <li><a href="data/derived/ny16_primary_county_comparison.csv">Primary data (CSV)</a></li>
+        <li><a href="https://jonathancervas.com/2022/NY/CERVAS-SM-NY-2022.pdf#page=20">2022 Special Master report (page 20)</a></li>
+        <li><a href="https://www.nysenate.gov/transcripts/2024-02-28t1358">February 28, 2024 Senate debate (page 1015)</a></li>
+        <li><a href="https://gothamist.com/news/new-ny-congressional-districts-would-give-dems-a-boost">Gothamist: 2024 redistricting</a></li>
+        <li><a href="https://abcnews.com/538/15-elections-watch-new-york-colorado-utah-south/story?id=111358930">ABC News / OpenSecrets: 2024 outside spending</a></li>
+        <li>Jeffrey Wice, telephone interview, December 11, 2026</li>
+        <li>Jonathan Cervas, email interview, December 11, 2026</li>
+      </ul>
+    </div>
+
+    <!-- Resize all Datawrapper embeds using a single listener. -->
+    <script>
+      window.addEventListener('message', function (event) {
+        if (!event.data || !event.data['datawrapper-height']) return;
+        document.querySelectorAll('iframe[data-external="1"]').forEach(function (frame) {
+          if (frame.contentWindow === event.source) {
+            var heights = event.data['datawrapper-height'];
+            Object.keys(heights).forEach(function (key) {
+              var height = Number(heights[key]);
+              if (Number.isFinite(height) && height > 0) frame.style.height = height + 'px';
+            });
+          }
+        });
+      });
+    </script>
+  </body>
+</html>

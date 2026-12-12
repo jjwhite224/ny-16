@@ -1,180 +1,134 @@
+/* Custom headline font: place your licensed font file in fonts/. */
+@font-face {
+  font-family: Mastodon;
+  src: url("fonts/Mastodon.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
 
-/* These are our default styles. They give the page its structure, but they're not responsive. Try opening it on your phone to see   */
-
-* { box-sizing: border-box; }
+* {
+  box-sizing: border-box;
+}
 
 body {
-  background-color: #F5F4F2;
-  color: #0E0D0B;
-  padding: 0 20px;
-}
-
-iframe {
-  display: block;
-  width: 600px;
-  border: none;
-  
-}
-#datawrapper-chart-5nYTm{
-  width: 100%;
-  max-width: 600px;
-  margin: 0 auto;
-}
-#datawrapper-chart-nu9Eh {
-  width: 100%;
-  max-width: 600px;
-  margin: 0 auto;
-}
-
-#maps {
-  display: flex;
-  gap: 10px;
-  align-items: flex-start;
-}
-
-#maps iframe {
-  flex: 1 1 0;
-  width: 0;
-  min-width: 0;
+  margin: 0;
+  background-color: #efe4d2;
+  color: #302923;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 18px;
+  line-height: 1.65;
 }
 
 #container {
+  max-width: 900px;
   margin: 0 auto;
-}
-
-#article {
-  display: flex;
-  align-items: flex-start;
-}
-
-#story-text {
-  flex: 1;
-  min-width: 0;
+  padding: 24px 20px 40px;
 }
 
 #title-box {
   text-align: center;
-  margin-bottom: 20px;
+  border-bottom: 2px solid #985c43;
+  padding-bottom: 20px;
+  margin-bottom: 24px;
 }
 
 h1 {
-  font-family:Arial, Helvetica, sans-serif;
-  font-size: 36px;
+  font-family: Mastodon, Georgia, serif;
+  font-weight: normal;
+  font-size: 46px;
+  color: #603c2e;
+  line-height: 1.15;
+  margin: 12px 0;
 }
 
 #subhed {
   font-family: Arial, Helvetica, sans-serif;
-  font-style: italic;
-  font-size: 26px;
-  margin-bottom: 10px;
+  font-size: 20px;
+  line-height: 1.4;
+  max-width: 720px;
+  margin: 12px auto 18px;
 }
 
-
-p {
-  font-family: Georgia, 'Times New Roman', Times, serif;
-  font-size: 18px;
-  margin-bottom: 10px;
-  line-height: 26px;
-}
-
-
-
-#sidebar {
-  width: 220px;
-  flex-shrink: 0;
-  margin-left: 20px;
-  background-color: #CCC7BD;
-  padding: 10px;
-  overflow-wrap: anywhere;
-}
-
-#sidebar h2:first-child {
-  margin-top: 0;
-}
-
-h2 {
+#title-box p:not(#subhed) {
   font-family: Arial, Helvetica, sans-serif;
-  font-size: 24px;
-  margin-bottom: 10px;
+  font-size: 14px;
+  margin: 4px 0;
 }
 
-
-ul {
-  padding-inline-start: 0;
-  list-style-type: none;
+#author {
+  font-weight: bold;
 }
-li {
-  margin-bottom: 10px;
+
+#story-text p {
+  max-width: 680px;
+  margin: 20px auto;
+  text-align: left;
 }
 
 a {
-  color: #0E0D0B;
+  color: #79432e;
   text-decoration: underline;
 }
 
-
-/* Everything below this are responsive styles. They will make the page adapt to different screen sizes. */
-
-/* Step 1: Make the page container and sections fluid. Note how we replace the fixed widths with a percentage and instead use pixels to specify a maximum width. That's because we want the page to take up the full width of the screen. */
-
-#container {
-  width: 100%;
-  max-width: 960px;
+iframe {
+  display: block;
+  width: 100% !important;
+  border: none;
 }
 
-#article {
-  width: 100%;
-  max-width: 960px;
+#story-text > iframe {
+  max-width: 760px;
+  min-width: 0 !important;
+  margin: 28px auto;
+  background-color: white;
 }
 
-#title-box {
-  width: 100%;
-  max-width: 960px;
+#maps {
+  display: flex;
+  gap: 12px;
+  margin: 28px 0;
 }
 
-/* Step 2: Make the image size fluid. It's the same idea as the container: Instead of setting a fixed size, we want it to take up the full width of the screen, But then get no larger than the max width. */
-
-#lead-image {
-  width: 100%;
-  max-width: 960px;
+#maps iframe {
+  flex: 1 1 0;
+  min-width: 0;
+  background-color: white;
 }
 
-/* This is a media query. It tells the browser to only apply styles inside of it if the screen is smaller than 750px wide. You can use this to set specific styles for phones and other small devices. */
-@media (max-width: 750px){
+h2 {
+  font-family: Mastodon, Georgia, serif;
+  font-weight: normal;
+  font-size: 22px;
+  color: #603c2e;
+  border-top: 1px solid #985c43;
+  padding-top: 20px;
+  margin-top: 30px;
+}
 
-  /* These three styles will make the article and sidebar stack atop each other instead of sitting side by side. The article will be on top, with the sidebar below. Both will also take up the full width of the screen. */
+ul {
+  font-size: 15px;
+  padding-left: 22px;
+}
 
-  #article {
-    flex-direction: column;
-  }
-
-  #story-text {
-    width: 100%;
-  }
-
-  #sidebar {
-    width: 100%;
-    margin-left: 0;
-    margin-top: 20px;
-  }
-
+@media (max-width: 700px) {
   #maps {
     flex-direction: column;
   }
 
   #maps iframe {
     flex: none;
-    width: 100%;
   }
 
-  /* Finally, we adjust the font sizes for smaller screens */
-
   h1 {
-    font-size: 28px;
+    font-size: 32px;
   }
 
   #subhed {
-    font-size: 20px;
+    font-size: 18px;
   }
 
+  body {
+    font-size: 17px;
+  }
 }
