@@ -75,6 +75,7 @@ iframe {
   display: block;
   width: 100% !important;
   border: none;
+  background-color: #EFE4D2;
 }
 
 #story-text > iframe {
